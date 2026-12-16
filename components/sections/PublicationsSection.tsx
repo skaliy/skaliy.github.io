@@ -36,7 +36,7 @@ export const PublicationsSection = () => {
         <ol id="publications-list" className="divide-y divide-nord4 dark:divide-nord2 -my-4 sm:-my-6">
           {displayedPublications.map((pub) => (
             <li key={pub.title} className="flex gap-4 sm:gap-6 py-4 sm:py-6">
-              <span className="w-12 flex-shrink-0 pt-0.5 text-sm font-medium tabular-nums text-nord3 dark:text-nord4">
+              <span className="w-12 sm:w-28 flex-shrink-0 pt-0.5 text-sm font-medium tabular-nums text-nord3 dark:text-nord4">
                 {pub.year}
               </span>
               <div className="flex-1 min-w-0">

@@ -2,11 +2,27 @@ import { Talk } from "./types"
 
 export const talksData: Talk[] = [
   {
+    title: "Who writes the report, who reads it?",
+    location: "Bergen, Norway",
+    date: "10 December 2026",
+    year: 2026,
+    category: "Healthcare AI",
+    locationLinkLabel: "MMIV Conference",
+    locationLink: "https://mmiv.no/mmiv-conference-2026"
+  },
+  {
     title: "Workshop: patient-friendly translation of radiology reports",
     location: "PRESIMAL research school, Sola Strand Hotel, Sola, Norway",
     date: "4–6 November 2026",
     year: 2026,
     category: "Healthcare AI"
+  },
+  {
+    title: "Hva er mulig med KI i dag?",
+    location: "Tekna, Bergen, Norway",
+    date: "28 October 2026",
+    year: 2026,
+    category: "AI"
   },
   {
     title: "Integrating LLMs and computer vision into radiological workflows",

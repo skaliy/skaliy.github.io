@@ -8,7 +8,7 @@ export const experienceData: JobDetail[] = [
     description: "Teaching and research in artificial intelligence and software engineering.",
   },
   {
-    title: "Data scientist / researcher (part-time)",
+    title: "Researcher (part-time)",
     company: "Mohn Medical Imaging and Visualization Centre (MMIV), Haukeland University Hospital",
     period: "2026 – present",
     description: "Research and development of AI solutions for medical imaging and reporting.",

@@ -30,7 +30,7 @@ export const TalksSection = () => {
         <div id="talks-list" className="space-y-8">
           {groupByYear(displayedTalks).map(({ year, talks }) => (
             <div key={year} className="sm:flex sm:gap-6">
-              <h3 className="w-12 flex-shrink-0 mb-2 sm:mb-0 text-sm font-semibold tabular-nums text-accent dark:text-nord8">
+              <h3 className="sm:w-28 flex-shrink-0 mb-2 sm:mb-0 text-sm font-semibold tabular-nums text-accent dark:text-nord8">
                 {year}
               </h3>
               <ul className="flex-1 min-w-0 space-y-4">

@@ -27,7 +27,12 @@ export const Sidebar = ({ activeSection, onSectionClick }: SidebarProps) => {
             height={160}
           />
         </picture>
-        <p className="text-lg font-medium tracking-tight">{profile.name}</p>
+        <p className="font-serif text-xl leading-snug tracking-tight">{profile.name}</p>
+        <ul className="mt-2 text-sm leading-relaxed text-nord3 dark:text-nord4">
+          {profile.roles.map((role) => (
+            <li key={role}>{role}</li>
+          ))}
+        </ul>
       </div>
 
       <nav className="flex-grow" aria-label="Main navigation">

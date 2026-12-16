@@ -49,12 +49,12 @@ export const TeachingSection = () => {
                 {group.items.map((item) => (
                   <li
                     key={item.text}
-                    className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-x-4 text-nord2 dark:text-nord4"
+                    className="flex flex-col sm:flex-row sm:items-baseline gap-x-6 text-nord2 dark:text-nord4"
                   >
-                    <span>{item.text}</span>
-                    <span className="text-sm tabular-nums whitespace-nowrap text-nord3 dark:text-nord4">
+                    <span className="sm:w-28 flex-shrink-0 text-sm tabular-nums text-nord3 dark:text-nord4">
                       {item.period}
                     </span>
+                    <span>{item.text}</span>
                   </li>
                 ))}
               </ul>

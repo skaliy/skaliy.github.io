@@ -92,7 +92,7 @@ const jsonLd = {
   description,
   url: siteUrl,
   image: `${siteUrl}/skaliy.png`,
-  email: "skaliyugarasan@hotmail.com",
+  email: "satheshkumar.kaliyugarasan@hvl.no",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Bergen",
