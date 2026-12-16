@@ -8,10 +8,10 @@ export const experienceData: JobDetail[] = [
     description: "Teaching and research in artificial intelligence and software engineering.",
   },
   {
-    title: "Researcher (part-time)",
+    title: "Researcher",
     company: "Mohn Medical Imaging and Visualization Centre (MMIV), Haukeland University Hospital",
-    period: "2026 – present",
-    description: "Research and development of AI solutions for medical imaging and reporting.",
+    period: "2025 – present",
+    description: "Research and development of AI solutions for medical imaging and reporting, in close collaboration with radiologists. Postdoctoral fellow on the ASIS project (AI-supported Services for Image Diagnostics in Western Norway) in 2025–2026, part-time since 2026.",
   },
   {
     title: "Consultant (part-time)",
@@ -25,12 +25,6 @@ export const experienceData: JobDetail[] = [
     period: "2023 – present",
     description: "Co-founded an AI consultancy, working on software development and training.",
     link: "https://akademix.no/",
-  },
-  {
-    title: "Postdoctoral fellow",
-    company: "Mohn Medical Imaging and Visualization Centre (MMIV), Haukeland University Hospital",
-    period: "2025 – 2026",
-    description: "Research and development of AI solutions for medical imaging and reporting within the ASIS project (AI-supported Services for Image Diagnostics in Western Norway), in close collaboration with radiologists.",
   },
   {
     title: "Data scientist",
