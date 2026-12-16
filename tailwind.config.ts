@@ -1,6 +1,5 @@
 /** @type {import('tailwindcss').Config} */
 const config = {
-  darkMode: 'class',
   content: [
     './pages/**/*.{js,ts,jsx,tsx,mdx}',
     './components/**/*.{js,ts,jsx,tsx,mdx}',
@@ -21,9 +20,7 @@ const config = {
         nord4: "#d8d0bf",
         nord5: "#f4f0e8",
         nord6: "#fbf9f4",
-        nord8: "#4fd0d8",
         accent: "#006f79",
-        accentDark: "#4fd0d8",
       },
     },
   },

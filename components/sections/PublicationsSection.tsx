@@ -17,7 +17,7 @@ const Authors = ({ authors }: { authors: string }) => {
   return (
     <>
       {before}
-      <span className="font-semibold text-nord1 dark:text-nord6">{SELF}</span>
+      <span className="font-semibold text-nord1">{SELF}</span>
       {after}
     </>
   )
@@ -33,24 +33,24 @@ export const PublicationsSection = () => {
     <section id="publications-section" className="mb-16 sm:mb-20 scroll-mt-20 sm:scroll-mt-24">
       <SectionHeader description="Selected peer-reviewed publications">Publications</SectionHeader>
       <Card>
-        <ol id="publications-list" className="divide-y divide-nord4 dark:divide-nord2 -my-4 sm:-my-6">
+        <ol id="publications-list" className="divide-y divide-nord4 -my-4 sm:-my-6">
           {displayedPublications.map((pub) => (
             <li key={pub.title} className="flex gap-4 sm:gap-6 py-4 sm:py-6">
-              <span className="w-12 sm:w-28 flex-shrink-0 pt-0.5 text-sm font-medium tabular-nums text-nord3 dark:text-nord4">
+              <span className="w-12 sm:w-28 flex-shrink-0 pt-0.5 text-sm font-medium tabular-nums text-nord3">
                 {pub.year}
               </span>
               <div className="flex-1 min-w-0">
-                <h3 className="text-base sm:text-lg font-semibold leading-snug text-nord1 dark:text-nord6">
+                <h3 className="text-base sm:text-lg font-semibold leading-snug text-nord1">
                   {pub.title}
                 </h3>
-                <p className="mt-1 text-sm text-nord2 dark:text-nord4">
+                <p className="mt-1 text-sm text-nord2">
                   <Authors authors={pub.authors} />
                 </p>
-                <p className="text-sm italic text-nord3 dark:text-nord4">{pub.venue}</p>
+                <p className="text-sm italic text-nord3">{pub.venue}</p>
 
                 {pub.note && (
-                  <p className="mt-2 inline-flex items-center gap-1.5 text-sm text-nord2 dark:text-nord5">
-                    <Award className="w-4 h-4 text-accent dark:text-nord8" aria-hidden="true" />
+                  <p className="mt-2 inline-flex items-center gap-1.5 text-sm text-nord2">
+                    <Award className="w-4 h-4 text-accent" aria-hidden="true" />
                     {pub.note}
                   </p>
                 )}
@@ -59,7 +59,7 @@ export const PublicationsSection = () => {
                   <div>
                     <a
                       href={pub.link}
-                      className="inline-flex items-center gap-1.5 text-sm text-accent dark:text-nord8 underline underline-offset-2 hover:no-underline min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent dark:focus-visible:ring-nord8 rounded-sm"
+                      className="inline-flex items-center gap-1.5 text-sm text-accent underline underline-offset-2 hover:no-underline min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm"
                       target="_blank"
                       rel="noopener noreferrer"
                     >

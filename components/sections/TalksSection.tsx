@@ -30,21 +30,21 @@ export const TalksSection = () => {
         <div id="talks-list" className="space-y-8">
           {groupByYear(displayedTalks).map(({ year, talks }) => (
             <div key={year} className="sm:flex sm:gap-6">
-              <h3 className="sm:w-28 flex-shrink-0 mb-2 sm:mb-0 text-sm font-semibold tabular-nums text-accent dark:text-nord8">
+              <h3 className="sm:w-28 flex-shrink-0 mb-2 sm:mb-0 text-sm font-semibold tabular-nums text-accent">
                 {year}
               </h3>
               <ul className="flex-1 min-w-0 space-y-4">
                 {talks.map((talk) => (
                   <li key={`${talk.title}-${talk.date}`}>
-                    <p className="font-medium leading-snug text-nord1 dark:text-nord6">{talk.title}</p>
-                    <p className="mt-0.5 text-sm text-nord3 dark:text-nord4">
+                    <p className="font-medium leading-snug text-nord1">{talk.title}</p>
+                    <p className="mt-0.5 text-sm text-nord3">
                       {talk.locationLink && talk.locationLinkLabel ? (
                         <>
                           <a
                             href={talk.locationLink}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-accent dark:text-nord8 underline underline-offset-2 hover:no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent dark:focus-visible:ring-nord8 rounded-sm"
+                            className="text-accent underline underline-offset-2 hover:no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm"
                           >
                             {talk.locationLinkLabel}
                           </a>

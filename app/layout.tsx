@@ -1,7 +1,6 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
-import { ThemeProvider } from "@/components/providers/ThemeProvider";
 import { SkipLink } from "@/components/layout/SkipLink";
 
 const geistSans = Geist({
@@ -20,10 +19,7 @@ const description =
   "Associate professor at the Western Norway University of Applied Sciences (HVL) and part-time researcher at MMIV, working on applied AI, deep learning for medical image analysis and software engineering.";
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f4f0e8" },
-    { media: "(prefers-color-scheme: dark)", color: "#00303f" },
-  ],
+  themeColor: "#f4f0e8",
 };
 
 export const metadata: Metadata = {
@@ -145,24 +141,16 @@ export default function RootLayout({
     <html
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable}`}
-      suppressHydrationWarning
     >
       <head>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem("theme");var d=t?t==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches;if(d)document.documentElement.classList.add("dark")}catch(e){}})();`,
-          }}
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
       <body className="font-sans antialiased">
-        <ThemeProvider>
-          <SkipLink />
-          {children}
-        </ThemeProvider>
+        <SkipLink />
+        {children}
       </body>
     </html>
   );

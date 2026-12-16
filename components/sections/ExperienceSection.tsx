@@ -4,7 +4,7 @@ import { SectionHeader } from "@/components/ui/SectionHeader"
 import { experienceData, JobDetail } from "@/data"
 
 const linkClass =
-  "inline-flex items-center gap-1.5 text-sm text-accent dark:text-nord8 underline underline-offset-2 hover:no-underline min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent dark:focus-visible:ring-nord8 rounded-sm"
+  "inline-flex items-center gap-1.5 text-sm text-accent underline underline-offset-2 hover:no-underline min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm"
 
 const TimelineItem = ({ job }: { job: JobDetail }) => {
   const isCurrent = job.period.includes("present")
@@ -14,40 +14,40 @@ const TimelineItem = ({ job }: { job: JobDetail }) => {
       {/* Timeline rail and marker */}
       <span
         aria-hidden="true"
-        className="absolute left-[5px] top-3 bottom-0 w-px bg-nord4 dark:bg-nord2 group-last:hidden"
+        className="absolute left-[5px] top-3 bottom-0 w-px bg-nord4 group-last:hidden"
       />
       <span
         aria-hidden="true"
         className={`absolute left-0 top-1.5 h-[11px] w-[11px] rounded-full border-2 ${
           isCurrent
-            ? "border-accent bg-accent dark:border-nord8 dark:bg-nord8"
-            : "border-nord3 bg-nord6 dark:border-nord4 dark:bg-nord1"
+            ? "border-accent bg-accent"
+            : "border-nord3 bg-nord6"
         }`}
       />
 
       <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-x-4">
-        <h3 className="text-lg font-semibold text-nord1 dark:text-nord6">{job.title}</h3>
-        <p className="text-sm tabular-nums whitespace-nowrap text-nord3 dark:text-nord4">
+        <h3 className="text-lg font-semibold text-nord1">{job.title}</h3>
+        <p className="text-sm tabular-nums whitespace-nowrap text-nord3">
           {isCurrent ? (
-            <span className="font-medium text-accent dark:text-nord8">{job.period}</span>
+            <span className="font-medium text-accent">{job.period}</span>
           ) : (
             job.period
           )}
         </p>
       </div>
-      <p className="text-sm text-nord3 dark:text-nord4">{job.company}</p>
+      <p className="text-sm text-nord3">{job.company}</p>
 
       {job.description && (
-        <p className="mt-2 text-nord2 dark:text-nord4 text-sm sm:text-base leading-relaxed">
+        <p className="mt-2 text-nord2 text-sm sm:text-base leading-relaxed">
           {job.description}
         </p>
       )}
 
       {job.details && (
-        <ul className="mt-2 space-y-1.5 text-nord2 dark:text-nord4 text-sm sm:text-base leading-relaxed">
+        <ul className="mt-2 space-y-1.5 text-nord2 text-sm sm:text-base leading-relaxed">
           {job.details.map((detail) => (
             <li key={detail} className="flex items-start">
-              <span className="mr-3 mt-2.5 h-1 w-1 rounded-full bg-nord3 dark:bg-nord4 flex-shrink-0" />
+              <span className="mr-3 mt-2.5 h-1 w-1 rounded-full bg-nord3 flex-shrink-0" />
               <span>{detail}</span>
             </li>
           ))}
@@ -89,22 +89,22 @@ export const ExperienceSection = () => {
         </ol>
 
         {earlyRoles.length > 0 && (
-          <div className="mt-8 pt-6 border-t border-nord4 dark:border-nord2">
-            <h3 className="text-sm font-semibold text-nord3 dark:text-nord4 mb-3">
+          <div className="mt-8 pt-6 border-t border-nord4">
+            <h3 className="text-sm font-semibold text-nord3 mb-3">
               Earlier roles
             </h3>
-            <ul className="divide-y divide-nord4/70 dark:divide-nord2/70">
+            <ul className="divide-y divide-nord4/70">
               {earlyRoles.map((job, index) => (
                 <li
                   key={`${job.company}-${index}`}
                   className="py-2 flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-x-4 text-sm"
                 >
-                  <span className="text-nord2 dark:text-nord4">
-                    <span className="font-medium text-nord1 dark:text-nord6">{job.title}</span>
+                  <span className="text-nord2">
+                    <span className="font-medium text-nord1">{job.title}</span>
                     {", "}
                     {job.company}
                   </span>
-                  <span className="tabular-nums whitespace-nowrap text-nord3 dark:text-nord4">{job.period}</span>
+                  <span className="tabular-nums whitespace-nowrap text-nord3">{job.period}</span>
                 </li>
               ))}
             </ul>

@@ -22,8 +22,8 @@ export const SocialIcons = ({ size = "small" }: SocialIconsProps) => {
           title={social.label}
           {...(social.external && { target: "_blank", rel: "noopener noreferrer" })}
           className="
-            text-nord3 dark:text-nord4 hover:text-accent dark:hover:text-nord8 transition-colors
-            focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent dark:focus-visible:ring-nord8
+            text-nord3 hover:text-accent transition-colors
+            focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent
             rounded-lg min-h-11 min-w-11 flex items-center justify-center
           "
         >

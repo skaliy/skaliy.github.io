@@ -21,12 +21,12 @@ export const AboutSection = () => {
 
       <h1
         id="about-heading"
-        className="font-serif text-4xl sm:text-5xl xl:text-6xl font-normal leading-[1.08] tracking-tight text-nord0 dark:text-nord6 text-balance"
+        className="font-serif text-4xl sm:text-5xl xl:text-6xl font-normal leading-[1.08] tracking-tight text-nord0 text-balance"
       >
         {profile.name}
       </h1>
 
-      <p className="mt-4 mb-8 flex flex-col sm:flex-row sm:flex-wrap gap-x-3 gap-y-1 text-base font-medium text-accent dark:text-nord8">
+      <p className="mt-4 mb-8 flex flex-col sm:flex-row sm:flex-wrap gap-x-3 gap-y-1 text-base font-medium text-accent">
         {profile.roles.map((role, index) => (
           <span key={role} className="flex gap-x-3">
             {index > 0 && <span aria-hidden="true" className="hidden sm:inline">·</span>}
@@ -35,7 +35,7 @@ export const AboutSection = () => {
         ))}
       </p>
 
-      <div className="space-y-4 text-base sm:text-lg leading-relaxed text-nord2 dark:text-nord4 max-w-2xl">
+      <div className="space-y-4 text-base sm:text-lg leading-relaxed text-nord2 max-w-2xl">
         <p>
           I am an associate professor at the Western Norway University of Applied
           Sciences (HVL) in Bergen, where I teach and research AI and software

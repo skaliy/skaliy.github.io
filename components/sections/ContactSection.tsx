@@ -23,28 +23,28 @@ export const ContactSection = () => {
     <section id="contact-section" className="mb-16 sm:mb-20 scroll-mt-20 sm:scroll-mt-24">
       <SectionHeader>Contact</SectionHeader>
       <Card>
-        <p className="text-nord2 dark:text-nord4 leading-relaxed max-w-2xl">
+        <p className="text-nord2 leading-relaxed max-w-2xl">
           For research collaborations, student projects or speaking invitations,
           email is the best way to reach me.
         </p>
         <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-5 mt-6">
           {items.map((item) => (
             <li key={item.label} className="flex items-start gap-3 min-w-0">
-              <span className="flex h-9 w-9 flex-shrink-0 items-center justify-center  text-nord3 dark:text-nord4">
+              <span className="flex h-9 w-9 flex-shrink-0 items-center justify-center  text-nord3">
                 <item.icon className="w-4 h-4" aria-hidden="true" />
               </span>
               <div className="min-w-0">
-                <p className="text-xs font-medium text-nord3 dark:text-nord4">{item.label}</p>
+                <p className="text-xs font-medium text-nord3">{item.label}</p>
                 {item.href ? (
                   <a
                     href={item.href}
                     {...(item.external && { target: "_blank", rel: "noopener noreferrer" })}
-                    className="break-words text-accent dark:text-nord8 underline underline-offset-2 hover:no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent dark:focus-visible:ring-nord8 rounded-sm"
+                    className="break-words text-accent underline underline-offset-2 hover:no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm"
                   >
                     {item.value}
                   </a>
                 ) : (
-                  <p className="text-nord1 dark:text-nord5">{item.value}</p>
+                  <p className="text-nord1">{item.value}</p>
                 )}
               </div>
             </li>

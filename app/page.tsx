@@ -12,7 +12,7 @@ import { profile } from "@/data"
 
 export default function PortfolioPage() {
   return (
-    <div className="min-h-screen bg-nord5 dark:bg-nord0 transition-colors duration-300 flex flex-col">
+    <div className="min-h-screen bg-nord5 transition-colors duration-300 flex flex-col">
       <div className="md:flex md:max-w-[1600px] md:mx-auto md:w-full flex-grow">
         <Navigation />
 
@@ -30,11 +30,11 @@ export default function PortfolioPage() {
             <TalksSection />
             <ContactSection />
 
-            <footer className="border-t border-nord4 dark:border-nord2 py-8 text-sm text-nord3 dark:text-nord4 flex flex-col sm:flex-row gap-2 sm:items-center sm:justify-between">
+            <footer className="border-t border-nord4 py-8 text-sm text-nord3 flex flex-col sm:flex-row gap-2 sm:items-center sm:justify-between">
               <span>© {new Date().getFullYear()} {profile.name}</span>
               <a
                 href="#main-content"
-                className="self-start sm:self-auto hover:text-accent dark:hover:text-nord8 underline-offset-2 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent dark:focus-visible:ring-nord8 rounded-sm"
+                className="self-start sm:self-auto hover:text-accent underline-offset-2 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm"
               >
                 Back to top
               </a>
