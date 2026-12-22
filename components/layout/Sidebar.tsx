@@ -12,15 +12,15 @@ interface SidebarProps {
 export const Sidebar = ({ activeSection, onSectionClick }: SidebarProps) => {
   return (
     <aside className="sticky top-0 w-72 h-screen overflow-y-auto bg-nord6 border-r border-nord4 text-nord1 px-6 py-8 hidden md:flex md:flex-col shrink-0">
-      <div className="mb-10">
+      <div className="mb-10 text-center">
         <picture>
           <source srcSet="/skaliy.webp" type="image/webp" />
           <img
             src="/skaliy.png"
             alt={`Portrait of ${profile.name}`}
-            className="mb-5 rounded-sm w-36 h-40 object-cover"
+            className="mx-auto mb-5 rounded-full w-36 h-36 object-cover object-[50%_20%]"
             width={144}
-            height={160}
+            height={144}
           />
         </picture>
         <p className="font-serif text-xl leading-snug tracking-tight">{profile.name}</p>
