@@ -47,18 +47,8 @@ export const MobileHeader = ({ activeSection, onSectionClick }: MobileHeaderProp
           <a
             href="#main-content"
             onClick={() => setIsMobileMenuOpen(false)}
-            className="flex items-center gap-3 min-w-0 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            className="flex min-h-11 items-center px-1 min-w-0 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
           >
-            <picture>
-              <source srcSet="/skaliy.webp" type="image/webp" />
-              <img
-                src="/skaliy.png"
-                alt=""
-                className="rounded-full w-8 h-8 object-cover ring-1 ring-nord4"
-                width={32}
-                height={32}
-              />
-            </picture>
             <span className="text-base font-semibold truncate">{profile.shortName}</span>
           </a>
           <div className="flex items-center gap-1">

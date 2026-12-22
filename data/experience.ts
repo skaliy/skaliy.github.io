@@ -11,7 +11,7 @@ export const experienceData: JobDetail[] = [
     title: "Researcher",
     company: "Mohn Medical Imaging and Visualization Centre (MMIV), Haukeland University Hospital",
     period: "2025 – present",
-    description: "Research and development of AI solutions for medical imaging and reporting, in close collaboration with radiologists. Postdoctoral fellow on the ASIS project (AI-supported Services for Image Diagnostics in Western Norway) in 2025–2026, part-time since 2026.",
+    description: "Research and development of AI solutions for medical imaging and reporting, in close collaboration with radiologists. Postdoctoral fellow on the ASIS project (AI-supported Services for Image Diagnostics in Western Norway) in 2025\u2060–\u20602026, part-time since 2026.",
   },
   {
     title: "Consultant (part-time)",

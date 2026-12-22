@@ -7,6 +7,7 @@ import { ShowMoreButton } from "@/components/ui/ShowMoreButton"
 import { talksData, Talk } from "@/data"
 
 const INITIAL_COUNT = 6
+const STEP = 6
 
 // talksData is kept in reverse chronological order
 const groupByYear = (talks: Talk[]) =>
@@ -18,10 +19,15 @@ const groupByYear = (talks: Talk[]) =>
   }, [])
 
 export const TalksSection = () => {
-  const [showAll, setShowAll] = useState(false)
+  const [visibleCount, setVisibleCount] = useState(INITIAL_COUNT)
 
-  const displayedTalks = showAll ? talksData : talksData.slice(0, INITIAL_COUNT)
-  const hiddenCount = talksData.length - INITIAL_COUNT
+  const displayedTalks = talksData.slice(0, visibleCount)
+
+  const showLess = () => {
+    setVisibleCount(INITIAL_COUNT)
+    // The collapsed list is much shorter, so bring its start back into view
+    document.getElementById("talks-section")?.scrollIntoView()
+  }
 
   return (
     <section id="talks-section" className="mb-16 sm:mb-20 scroll-mt-20 sm:scroll-mt-24">
@@ -38,6 +44,11 @@ export const TalksSection = () => {
                   <li key={`${talk.title}-${talk.date}`}>
                     <p className="font-medium leading-snug text-nord1">{talk.title}</p>
                     <p className="mt-0.5 text-sm text-nord3">
+                      <span className="whitespace-nowrap">
+                        {talk.date}
+                        <span aria-hidden="true"> ·</span>
+                        <span className="sr-only">,</span>
+                      </span>{" "}
                       {talk.locationLink && talk.locationLinkLabel ? (
                         <>
                           <a
@@ -53,9 +64,6 @@ export const TalksSection = () => {
                       ) : (
                         talk.location
                       )}
-                      <span aria-hidden="true"> · </span>
-                      <span className="sr-only">, </span>
-                      <span className="whitespace-nowrap">{talk.date}</span>
                     </p>
                   </li>
                 ))}
@@ -65,15 +73,15 @@ export const TalksSection = () => {
         </div>
       </Card>
 
-      {hiddenCount > 0 && (
-        <div className="flex justify-center mt-6">
-          <ShowMoreButton
-            expanded={showAll}
-            onToggle={() => setShowAll(!showAll)}
-            controls="talks-list"
-            moreLabel={`Show all ${talksData.length} talks`}
-          />
-        </div>
+      {talksData.length > INITIAL_COUNT && (
+        <ShowMoreButton
+          shown={displayedTalks.length}
+          total={talksData.length}
+          noun="talks"
+          controls="talks-list"
+          onShowMore={() => setVisibleCount((count) => count + STEP)}
+          onShowLess={showLess}
+        />
       )}
     </section>
   )

@@ -59,13 +59,15 @@ const TimelineItem = ({ job }: { job: JobDetail }) => {
           {job.detailsLink && (
             <a href={job.detailsLink.url} className={linkClass} target="_blank" rel="noopener noreferrer">
               {job.detailsLink.text}
-              <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+              <ExternalLink className="w-3.5 h-3.5 flex-shrink-0" aria-hidden="true" />
+              <span className="sr-only"> (opens in new tab)</span>
             </a>
           )}
           {job.link && (
             <a href={job.link} className={linkClass} target="_blank" rel="noopener noreferrer">
               {job.link.replace(/^https?:\/\/|\/$/g, "")}
-              <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+              <ExternalLink className="w-3.5 h-3.5 flex-shrink-0" aria-hidden="true" />
+              <span className="sr-only"> (opens in new tab)</span>
             </a>
           )}
         </div>

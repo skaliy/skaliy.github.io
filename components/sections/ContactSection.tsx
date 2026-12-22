@@ -30,9 +30,7 @@ export const ContactSection = () => {
         <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-5 mt-6">
           {items.map((item) => (
             <li key={item.label} className="flex items-start gap-3 min-w-0">
-              <span className="flex h-9 w-9 flex-shrink-0 items-center justify-center  text-nord3">
-                <item.icon className="w-4 h-4" aria-hidden="true" />
-              </span>
+              <item.icon className="w-4 h-4 mt-5 flex-shrink-0 text-nord3" aria-hidden="true" />
               <div className="min-w-0">
                 <p className="text-xs font-medium text-nord3">{item.label}</p>
                 {item.href ? (

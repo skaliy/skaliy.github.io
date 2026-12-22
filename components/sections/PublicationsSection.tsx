@@ -8,6 +8,7 @@ import { ShowMoreButton } from "@/components/ui/ShowMoreButton"
 import { publicationsData } from "@/data"
 
 const INITIAL_COUNT = 4
+const STEP = 4
 const SELF = "S. Kaliyugarasan"
 
 // Highlight my own name in the author list
@@ -24,10 +25,15 @@ const Authors = ({ authors }: { authors: string }) => {
 }
 
 export const PublicationsSection = () => {
-  const [showAll, setShowAll] = useState(false)
+  const [visibleCount, setVisibleCount] = useState(INITIAL_COUNT)
 
-  const displayedPublications = showAll ? publicationsData : publicationsData.slice(0, INITIAL_COUNT)
-  const hiddenCount = publicationsData.length - INITIAL_COUNT
+  const displayedPublications = publicationsData.slice(0, visibleCount)
+
+  const showLess = () => {
+    setVisibleCount(INITIAL_COUNT)
+    // The collapsed list is much shorter, so bring its start back into view
+    document.getElementById("publications-section")?.scrollIntoView()
+  }
 
   return (
     <section id="publications-section" className="mb-16 sm:mb-20 scroll-mt-20 sm:scroll-mt-24">
@@ -75,15 +81,15 @@ export const PublicationsSection = () => {
         </ol>
       </Card>
 
-      {hiddenCount > 0 && (
-        <div className="flex justify-center mt-6">
-          <ShowMoreButton
-            expanded={showAll}
-            onToggle={() => setShowAll(!showAll)}
-            controls="publications-list"
-            moreLabel={`Show all ${publicationsData.length} publications`}
-          />
-        </div>
+      {publicationsData.length > INITIAL_COUNT && (
+        <ShowMoreButton
+          shown={displayedPublications.length}
+          total={publicationsData.length}
+          noun="publications"
+          controls="publications-list"
+          onShowMore={() => setVisibleCount((count) => count + STEP)}
+          onShowLess={showLess}
+        />
       )}
     </section>
   )
