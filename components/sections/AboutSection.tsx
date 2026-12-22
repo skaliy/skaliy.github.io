@@ -7,18 +7,6 @@ export const AboutSection = () => {
       aria-labelledby="about-heading"
       className="mb-16 sm:mb-20 scroll-mt-20 sm:scroll-mt-24"
     >
-      {/* The sidebar shows the portrait from md up */}
-      <picture>
-        <source srcSet="/skaliy.webp" type="image/webp" />
-        <img
-          src="/skaliy.png"
-          alt={`Portrait of ${profile.name}`}
-          className="md:hidden mb-6 w-28 h-32 rounded-sm object-cover"
-          width={112}
-          height={128}
-        />
-      </picture>
-
       <h1
         id="about-heading"
         className="font-serif text-4xl sm:text-5xl xl:text-6xl font-normal leading-[1.08] tracking-tight text-nord0 text-balance"
