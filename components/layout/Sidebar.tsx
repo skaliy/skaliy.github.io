@@ -12,12 +12,24 @@ interface SidebarProps {
 export const Sidebar = ({ activeSection, onSectionClick }: SidebarProps) => {
   return (
     <aside className="sticky top-0 w-72 h-screen overflow-y-auto bg-nord6 border-r border-nord4 text-nord1 px-6 py-8 hidden md:flex md:flex-col shrink-0">
-      <a
-        href="#main-content"
-        className="mb-8 self-start font-serif text-xl leading-snug tracking-tight hover:text-accent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm"
-      >
-        {profile.name}
-      </a>
+      <div className="mb-10">
+        <picture>
+          <source srcSet="/skaliy.webp" type="image/webp" />
+          <img
+            src="/skaliy.png"
+            alt={`Portrait of ${profile.name}`}
+            className="mb-5 rounded-sm w-36 h-40 object-cover"
+            width={144}
+            height={160}
+          />
+        </picture>
+        <p className="font-serif text-xl leading-snug tracking-tight">{profile.name}</p>
+        <ul className="mt-2 text-sm leading-relaxed text-nord3">
+          {profile.roles.map((role) => (
+            <li key={role}>{role}</li>
+          ))}
+        </ul>
+      </div>
 
       <nav className="flex-grow" aria-label="Main navigation">
         <ul className="space-y-1">
